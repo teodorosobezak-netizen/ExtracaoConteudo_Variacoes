@@ -1,0 +1,16 @@
+{
+  "modelo": "gemini-3.5-flash",
+  "pasta_imagens": "../questoes_enem",
+  "pasta_saida": "textos_extraidos",
+  "extensao": ".png",
+  "sobrescrever": false,
+  "tentativas": 4,
+  "espera_segundos": 5,
+  "temperatura": 0.1,
+  "prompt": [
+    "Você vai receber a imagem de uma questão do ENEM.",
+    "1. Transcreva todo o texto exatamente como aparece, incluindo fontes e as alternativas A, B, C, D e E.",
+    "2. Para cada figura, gráfico, tabela ou ilustração, escreva [FIGURA: descrição completa] no local em que ela aparece.",
+    "3. Não inclua introduções, comentários ou a resposta da questão."
+  ]
+}
